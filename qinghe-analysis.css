@@ -1,0 +1,328 @@
+.qh-analysis {
+  box-sizing: border-box;
+  width: min(100%, 640px);
+  margin-inline: auto;
+  padding: clamp(17px, 4.5vw, 28px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 15px;
+  color: var(--qh-ink, #1d3a32);
+}
+
+.qh-analysis h1,
+.qh-analysis h2,
+.qh-analysis p,
+.qh-analysis ul,
+.qh-analysis dl,
+.qh-analysis dd {
+  margin: 0;
+}
+
+.qh-analysis button {
+  cursor: pointer;
+  font: inherit;
+}
+
+.qh-analysis :is(button, input):focus-visible {
+  outline: 2px solid var(--qh-pine, #235d53);
+  outline-offset: 2px;
+}
+
+.qh-analysis [hidden] {
+  display: none !important;
+}
+
+.qh-analysis-head {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  gap: 8px;
+  align-items: center;
+  text-align: center;
+}
+
+.qh-analysis-head h1 {
+  font-size: 19px;
+  font-weight: 780;
+}
+
+.qh-analysis .qh-analysis-control {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0;
+  border: 1px solid rgb(255 255 255 / 86%);
+  border-radius: 17px;
+  background: var(--qh-glass, #fbf7ee);
+  color: var(--qh-pine, #235d53);
+}
+
+.qh-analysis .qh-analysis-control:hover {
+  background: var(--qh-sage-soft, #dcefe6);
+}
+
+.qh-analysis .qh-analysis-today {
+  font-size: 12px;
+  font-weight: 720;
+}
+
+.qh-analysis-picker {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 9px;
+  padding: 11px;
+  border: 1px solid rgb(255 255 255 / 94%);
+  border-radius: 16px;
+  color: var(--qh-pine, #235d53);
+  background: var(--qh-glass, #fbf7ee);
+  font-size: 13px;
+}
+
+.qh-analysis-picker input {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  border: 1px solid var(--qh-line, #d6e5db);
+  border-radius: 10px;
+  padding-inline: 9px;
+  background: var(--qh-cream, #fbf7ee);
+  color: inherit;
+  font: inherit;
+  font-size: 16px;
+}
+
+.qh-analysis-picker button {
+  min-width: 44px;
+  min-height: 44px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--qh-pine, #235d53);
+  color: #fff;
+}
+
+.qh-analysis-strip {
+  position: relative;
+  min-width: 0;
+  display: flex;
+  padding-block: 4px 6px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  cursor: grab;
+  user-select: none;
+}
+
+.qh-analysis-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.qh-analysis-strip.is-dragging {
+  scroll-snap-type: none;
+}
+
+.qh-analysis-strip.is-dragging,
+.qh-analysis-strip.is-dragging .qh-analysis-day {
+  cursor: grabbing;
+}
+
+.qh-analysis .qh-analysis-day {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 3px;
+  flex: 0 0 calc(100% / 7);
+  min-width: 0;
+  min-height: 57px;
+  padding: 2px 0;
+  scroll-snap-align: center;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: inherit;
+  outline-offset: -2px;
+}
+
+.qh-analysis-day-num {
+  display: grid;
+  place-items: center;
+  width: clamp(32px, 8.5vw, 40px);
+  height: clamp(32px, 8.5vw, 40px);
+  border-radius: 50%;
+  font-family: Bahnschrift, var(--sans);
+  font-size: clamp(17px, 4.4vw, 22px);
+  font-weight: 740;
+  font-variant-numeric: tabular-nums;
+}
+
+.qh-analysis-day:hover .qh-analysis-day-num {
+  background: var(--qh-sage-soft, #dcefe6);
+}
+
+.qh-analysis-day[aria-current="date"] .qh-analysis-day-num {
+  background: var(--qh-pine, #235d53);
+  color: #fff;
+}
+
+.qh-analysis-weekday {
+  color: var(--qh-muted, #516b63);
+  font-size: 10.5px;
+}
+
+.qh-analysis-date-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 3px;
+  color: var(--qh-pine, #235d53);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.qh-analysis .qh-analysis-step {
+  background: transparent;
+  border-color: transparent;
+}
+
+.qh-analysis-card {
+  padding: clamp(14px, 4vw, 20px);
+  border: 1.5px solid rgb(255 255 255 / 86%);
+  border-radius: 23px;
+  background: var(--qh-glass, #fbf7ee);
+  box-shadow: var(--qh-shadow);
+}
+
+.qh-analysis-card h2 {
+  font-size: 17px;
+  font-weight: 750;
+}
+
+.qh-analysis-card p {
+  color: var(--qh-muted, #516b63);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.qh-analysis-card-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.qh-analysis-card-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 39px;
+  height: 39px;
+  border-radius: 14px;
+  background: var(--qh-sage-soft, #dcefe6);
+  color: var(--qh-pine, #235d53);
+}
+
+.qh-analysis-count {
+  margin-inline-start: auto;
+  color: var(--qh-pine, #235d53);
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.qh-analysis-record-content {
+  margin-top: 12px;
+}
+
+.qh-analysis .qh-analysis-empty {
+  border: 1px dashed var(--qh-line, #d6e5db);
+  border-radius: 13px;
+  padding: 13px 10px;
+  text-align: center;
+}
+
+.qh-analysis-record-list {
+  list-style: none;
+  padding: 0;
+}
+
+.qh-analysis-record {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 10px;
+  row-gap: 2px;
+  padding-block: 7px;
+  border-bottom: 1px solid var(--qh-line, #d6e5db);
+}
+
+.qh-analysis-record:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.qh-analysis-record-text {
+  display: grid;
+  gap: 3px;
+  flex: 1 1 95px;
+}
+
+.qh-analysis-record-text strong {
+  font-size: 14px;
+}
+
+.qh-analysis-record-text span {
+  color: var(--qh-muted, #516b63);
+  font-size: 11px;
+}
+
+.qh-analysis-score {
+  color: var(--qh-coral-ink, #9d4838);
+  font-size: 12px;
+  font-weight: 730;
+}
+
+.qh-analysis .qh-analysis-remove {
+  min-height: 44px;
+  min-width: 44px;
+  border: 0;
+  border-radius: 11px;
+  background: transparent;
+  color: var(--qh-muted, #516b63);
+  font-size: 11px;
+  text-decoration: underline;
+}
+
+.qh-analysis .qh-analysis-feedback {
+  margin-top: 7px;
+}
+
+.qh-analysis .qh-analysis-device-note {
+  margin-block: 4px 12px;
+}
+
+.qh-analysis-device-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.qh-analysis-device-grid div {
+  border: 1px solid rgb(255 255 255 / 90%);
+  border-radius: 13px;
+  padding: 10px;
+  background: rgb(251 247 238 / 60%);
+}
+
+.qh-analysis-device-grid dt {
+  color: var(--qh-pine, #235d53);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.qh-analysis-device-grid dd {
+  margin-top: 4px;
+  color: var(--qh-muted, #516b63);
+  font-size: 11px;
+}

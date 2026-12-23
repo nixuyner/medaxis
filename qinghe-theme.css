@@ -1,0 +1,338 @@
+/* Qinghe palette and theme for the existing MedAxis screens. */
+:root {
+  --qh-sage: #4f9f92;
+  --qh-pine: #235d53;
+  --qh-coral: #e38a75;
+  --qh-peach: #f8d7c8;
+  --qh-cream: #fbf7ee;
+  --qh-mint: #bfe4d5;
+  --qh-ink: #1d3a32;
+  --qh-muted: #516b63;
+  --qh-line: #d6e5db;
+  --qh-sage-soft: #dcefe6;
+  --qh-coral-ink: #9d4838;
+  --qh-glass: rgba(251, 247, 238, .74);
+  --qh-primary: linear-gradient(135deg, #4f9f92, #2f7c70);
+  --qh-action: linear-gradient(135deg, #317e72, #235d53);
+  --qh-backdrop:
+    radial-gradient(ellipse at 2% 2%, #bfe4d5 0, rgba(191, 228, 213, 0) 48%),
+    radial-gradient(ellipse at 98% 72%, rgba(237, 179, 156, .56), rgba(237, 179, 156, 0) 60%),
+    linear-gradient(150deg, #eef5ed, #fbf6ec 58%, #f8e3d4);
+  --qh-shadow: 0 12px 30px -18px rgba(35, 93, 83, .36);
+
+  --blue: var(--qh-pine);
+  --blue-deep: #1c4f45;
+  --blue-soft: var(--qh-sage-soft);
+  --coral: var(--qh-coral);
+  --coral-deep: var(--qh-coral-ink);
+  --ink: var(--qh-ink);
+  --ink-2: var(--qh-pine);
+  --muted: var(--qh-muted);
+  --line: var(--qh-line);
+  --card: var(--qh-cream);
+  --canvas-1: var(--qh-mint);
+  --canvas-2: var(--qh-cream);
+  --sans: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+}
+
+html,
+body {
+  color: var(--qh-ink);
+  background: var(--qh-cream);
+  accent-color: var(--qh-pine);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--qh-muted);
+}
+
+.phone {
+  background: var(--qh-backdrop);
+}
+
+.phone::before {
+  inset: 0;
+  height: auto;
+  background:
+    radial-gradient(circle at 111% 27%, transparent 199px, #fffc 200px, transparent 201px),
+    radial-gradient(circle at -16% 92%, transparent 274px, #fffa 275px, transparent 276px);
+}
+
+.tabbar {
+  background: rgba(251, 247, 238, .92);
+  border-color: #fff;
+  box-shadow: var(--qh-shadow);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.tab {
+  color: var(--qh-muted);
+  min-width: 0;
+}
+
+.tab.is-on {
+  color: var(--qh-pine);
+  background: var(--qh-sage-soft);
+}
+
+.chip,
+.tile,
+.s3-card,
+.mini,
+.p-stat,
+.p-list,
+.p-remind,
+.p-signout,
+.icon-btn,
+.ma-back,
+.ma-sheet {
+  background: var(--qh-glass);
+  border-color: #fffd;
+  box-shadow: var(--qh-shadow);
+}
+
+.chip {
+  backdrop-filter: blur(13px);
+  -webkit-backdrop-filter: blur(13px);
+}
+
+.icon-btn,
+.brand-mark,
+.chip-icon,
+.p-row-icon {
+  color: var(--qh-pine);
+}
+
+.chip-icon,
+.p-row-icon {
+  background: var(--qh-sage-soft);
+}
+
+.chip-label,
+.tile-label,
+.tile-foot,
+.s3-card-title,
+.bars em,
+.mini-label,
+.p-stat-label,
+.p-remind-sub {
+  color: var(--qh-muted);
+}
+
+.tile-value,
+.chip-value,
+.day-num,
+.bh-num,
+.s3-card-value,
+.mini-value,
+.p-stat-value {
+  font-family: Bahnschrift, var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+
+.s2-heart {
+  filter: sepia(.28) saturate(.74) drop-shadow(0 17px 26px rgba(127, 70, 55, .2));
+}
+
+.tile.is-blue,
+.p-card {
+  background: var(--qh-action);
+  color: var(--qh-cream);
+  box-shadow: var(--qh-shadow);
+}
+
+.tile.is-blue {
+  border-color: rgba(251, 247, 238, .34);
+}
+
+.tile.is-blue .tile-label,
+.tile.is-blue .tile-value,
+.tile.is-blue .tile-unit,
+.tile.is-blue .tile-foot,
+.tile-heart-icon,
+.p-mail,
+.p-badge {
+  color: var(--qh-cream);
+}
+
+.ecg-line {
+  stroke: var(--qh-cream);
+}
+
+.dotgrid i {
+  background: #cbded6;
+}
+
+.dotgrid i.is-on,
+.bars i.is-live {
+  background: var(--qh-sage);
+}
+
+.day.is-active .day-num {
+  background: var(--qh-pine);
+  color: var(--qh-cream);
+  box-shadow: var(--qh-shadow);
+}
+
+.big-heart {
+  filter: drop-shadow(0 14px 21px rgba(157, 72, 56, .19));
+}
+
+#heartFill stop:first-child {
+  stop-color: var(--qh-peach);
+}
+
+#heartFill stop:last-child {
+  stop-color: var(--qh-coral);
+}
+
+.big-heart-text,
+.bh-label,
+.bh-num small,
+.bh-note {
+  color: #50281f;
+}
+
+.bars i {
+  background: #b7dbce;
+}
+
+.p-row,
+.ma-item,
+.ma-setting,
+.ma-link,
+.ma-faq {
+  border-color: var(--qh-line);
+}
+
+.p-row:active,
+.ma-link:active,
+.ma-faq button:active {
+  background: var(--qh-sage-soft);
+}
+
+.p-row-chev,
+.ma-link {
+  color: var(--qh-muted);
+}
+
+.switch {
+  background: #b6cbc1;
+}
+
+.switch i {
+  background: var(--qh-cream);
+  box-shadow: 0 2px 5px rgba(35, 93, 83, .21);
+}
+
+.switch.is-on {
+  background: var(--qh-pine);
+}
+
+.p-signout {
+  color: var(--qh-coral-ink);
+}
+
+.p-signout:active {
+  background: var(--qh-peach);
+}
+
+.ma-detail {
+  background: transparent;
+}
+
+.ma-header {
+  color: var(--qh-ink);
+  background: rgba(251, 247, 238, .91);
+  border-color: var(--qh-line);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.ma-detail .ma-feature:not(.ma-confirm) {
+  background: linear-gradient(120deg, var(--qh-sage-soft), var(--qh-glass) 72%);
+  border-color: #fff;
+  box-shadow: var(--qh-shadow);
+}
+
+.ma-feature.ma-confirm {
+  background: linear-gradient(155deg, var(--qh-peach), var(--qh-glass) 80%);
+  border-color: #fff;
+  box-shadow: var(--qh-shadow);
+}
+
+.ma-back,
+.ma-kicker,
+.ma-device-icon,
+.ma-icon,
+.ma-time input,
+.ma-help-icon,
+.ma-faq button span:last-child,
+.ma-toast {
+  color: var(--qh-pine);
+}
+
+.ma-feature strong,
+.ma-section-title,
+.ma-item strong,
+.ma-setting strong,
+.ma-link strong,
+.ma-account strong,
+.ma-time,
+.ma-faq button {
+  color: var(--qh-ink);
+}
+
+.ma-intro,
+.ma-feature p,
+.ma-item small,
+.ma-link small,
+.ma-account small,
+.ma-setting-copy span,
+.ma-note,
+.ma-faq p {
+  color: var(--qh-muted);
+}
+
+.ma-pill,
+.ma-device-icon,
+.ma-icon,
+.ma-soon,
+.ma-help-icon,
+.ma-secondary,
+.ma-toast,
+.ma-account .p-avatar {
+  color: var(--qh-pine);
+  background: var(--qh-sage-soft);
+}
+
+.ma-device-icon {
+  box-shadow: inset 0 0 0 1px var(--qh-line);
+}
+
+.ma-setting select,
+.ma-time input {
+  color: var(--qh-pine);
+  background: var(--qh-cream);
+  border-color: var(--qh-line);
+}
+
+.ma-sign-icon {
+  color: var(--qh-coral-ink);
+  background: var(--qh-peach);
+}
+
+.ma-primary {
+  background: var(--qh-action);
+  color: var(--qh-cream);
+}
+
+.ma-danger {
+  background: var(--qh-coral-ink);
+}
+
+.ma-toast {
+  border-color: var(--qh-line);
+}

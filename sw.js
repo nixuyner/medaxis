@@ -1,8 +1,22 @@
 /* MedAxis PWA service worker — cache-first, offline ready */
-const CACHE = "medaxis-v3";
+const CACHE = "medaxis-v5-qinghe";
 const ASSETS = [
   "./",
   "./index.html",
+  "./medaxis.html",
+  "./qinghe-theme.css",
+  "./qinghe-symptoms.css",
+  "./qinghe-chat-device.css",
+  "./qinghe-navigation.css",
+  "./qinghe-analysis.css",
+  "./qinghe-records.js",
+  "./qinghe-analysis.js",
+  "./qinghe-symptoms.js",
+  "./qinghe-chat-device.js",
+  "./qinghe-navigation.js",
+  "./qinghe-avatar.svg",
+  "./qinghe-mascot.svg",
+  "./qinghe-neck-device.svg",
   "./manifest.webmanifest",
   "./icon-192.png",
   "./icon-512.png",

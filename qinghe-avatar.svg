@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="62 -12 376 376">
+  <title>小禾头像</title>
+  <defs>
+    <radialGradient id="face" cx="34%" cy="24%" r="82%">
+      <stop stop-color="#fffcf0"/>
+      <stop offset=".32" stop-color="#d5efe0"/>
+      <stop offset=".68" stop-color="#8bccbc"/>
+      <stop offset="1" stop-color="#449a8c"/>
+    </radialGradient>
+    <linearGradient id="leaf" x2=".8" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#a2dbcb"/><stop offset=".53" stop-color="#61af9e"/><stop offset="1" stop-color="#307e73"/>
+    </linearGradient>
+    <linearGradient id="limb" x2="1" y2=".12" gradientUnits="objectBoundingBox">
+      <stop stop-color="#70bcac"/><stop offset=".25" stop-color="#d3efe6"/><stop offset=".52" stop-color="#7fc6b8"/><stop offset="1" stop-color="#419987"/>
+    </linearGradient>
+    <linearGradient id="shoe" x2=".7" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#dcf5e9"/><stop offset=".51" stop-color="#92d4c6"/><stop offset="1" stop-color="#4caa9a"/>
+    </linearGradient>
+    <linearGradient id="shirt" x2="1" y2=".65" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f6e6c8"/><stop offset=".4" stop-color="#fff8e8"/><stop offset="1" stop-color="#d2bc98"/>
+    </linearGradient>
+    <linearGradient id="shorts" x2="1" y2=".35" gradientUnits="objectBoundingBox">
+      <stop stop-color="#88c6b7"/><stop offset=".43" stop-color="#65aa9b"/><stop offset="1" stop-color="#2a786e"/>
+    </linearGradient>
+    <linearGradient id="lace" x2=".71" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fff7e1"/><stop offset="1" stop-color="#ccae81"/>
+    </linearGradient>
+    <radialGradient id="blush">
+      <stop stop-color="#e7967e" stop-opacity=".55"/><stop offset="1" stop-color="#efad91" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#4f9f92" stop-opacity=".37"/><stop offset="1" stop-color="#4f9f92" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="shortsClip">
+      <path d="M152 569q93 22 195 0 40 50 45 154c3 23-34 47-85 45-39 1-53-19-57-60-5 40-16 59-61 60-48 1-87-13-85-35 3-65 16-121 48-164Z"/>
+    </clipPath>
+  </defs>
+  <g>
+    <ellipse cx="250" cy="203" rx="166" ry="141" fill="url(#face)" stroke="#fcfff7" stroke-width="4"/>
+    <path d="M99 244c30 49 80 75 151 76 77-1 124-28 152-77-19 60-77 100-152 101-73 0-132-39-151-100Z" fill="#23786e" opacity=".22"/>
+    <ellipse cx="161" cy="251" rx="35" ry="21" fill="url(#blush)"/>
+    <ellipse cx="335" cy="251" rx="35" ry="21" fill="url(#blush)"/>
+    <ellipse cx="171" cy="128" rx="23" ry="14" transform="rotate(-21 171 128)" fill="#fffdf3" opacity=".48"/>
+    <ellipse cx="198" cy="211" rx="14" ry="19" fill="#164c43"/>
+    <ellipse cx="300" cy="211" rx="14" ry="19" fill="#164c43"/>
+    <circle cx="203" cy="204" r="4.5" fill="#fffdf3"/>
+    <circle cx="305" cy="204" r="4.5" fill="#fffdf3"/>
+    <path d="M229 251q21 21 42 0" fill="none" stroke="#155045" stroke-width="8" stroke-linecap="round"/>
+    <path d="M250 76V26" fill="none" stroke="#2f8276" stroke-width="11" stroke-linecap="round"/>
+    <path d="M248 54C208-3 158 7 136 33c11 30 50 49 112 21Z" fill="url(#leaf)" stroke="#d8eee4" stroke-opacity=".67" stroke-width="2.4"/>
+    <path d="M252 54C281 7 341-11 374 28c-18 37-70 51-122 26Z" fill="url(#leaf)" stroke="#d8eee4" stroke-opacity=".67" stroke-width="2.4"/>
+    <path d="M151 32q39-4 97 22m4 0q59-29 107-30m-184-1q15 1 27 13m84-6q29-17 57-10" fill="none" stroke="#dcf4e9" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
