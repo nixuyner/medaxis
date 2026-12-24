@@ -7,7 +7,12 @@
 
 | 文件 | 作用 |
 |---|---|
-| `index.html` | 你的 App（在原文件基础上注入了 manifest / Apple meta / SW 注册） |
+| `index.html` / `medaxis.html` | 两个入口页面，共用青禾健康 App |
+| `qinghe-symptoms.js` / `qinghe-symptoms.css` | 01 部位选择、02 疼痛范围与评分 |
+| `qinghe-chat-device.js` / `qinghe-chat-device.css` | 03 小禾对话、04 颈部姿态监测设备介绍 |
+| `qinghe-analysis.js` / `qinghe-analysis.css` / `qinghe-records.js` | 按日期查看本地不适记录。记录可逐条删除，尚未接入设备测量数据 |
+| `qinghe-navigation.js` / `qinghe-navigation.css` / `qinghe-theme.css` | 页面路由、底部导航与全局青禾配色 |
+| `qinghe-*.svg` | 小禾头像、角色插画与颈姿仪插画 |
 | `manifest.webmanifest` | App 清单：名称、图标、全屏模式、主题色 |
 | `sw.js` | Service Worker：缓存优先，离线可用 |
 | `icon-192.png` / `icon-512.png` | 主图标 |
@@ -56,4 +61,4 @@ python3 -c "import qrcode; qrcode.make('https://你的链接/').save('qr.png')"
 - App 名称：改 `manifest.webmanifest` 里的 `name` / `short_name`
 - 主题色（状态栏颜色）：改 `manifest.webmanifest` 的 `theme_color` 和 `index.html` 里的 `theme-color`
 - 图标：替换 `icon-*.png` / `apple-touch-icon.png`（建议各尺寸都给一份）
-- 更新缓存：改动内容后，把 `sw.js` 里的 `CACHE = "medaxis-v1"` 版本号 +1，用户下次打开会自动更新
+- 更新缓存：改动内容后，把 `sw.js` 里的 `CACHE` 版本号加一。当前为 `medaxis-v5-qinghe`，用户下次打开会自动更新

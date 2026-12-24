@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 1105">
+  <title>小禾全身</title>
+  <defs>
+    <radialGradient id="face" cx="34%" cy="24%" r="82%">
+      <stop stop-color="#fffcf0"/>
+      <stop offset=".32" stop-color="#d5efe0"/>
+      <stop offset=".68" stop-color="#8bccbc"/>
+      <stop offset="1" stop-color="#449a8c"/>
+    </radialGradient>
+    <linearGradient id="leaf" x2=".8" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#a2dbcb"/><stop offset=".53" stop-color="#61af9e"/><stop offset="1" stop-color="#307e73"/>
+    </linearGradient>
+    <linearGradient id="limb" x2="1" y2=".12" gradientUnits="objectBoundingBox">
+      <stop stop-color="#70bcac"/><stop offset=".25" stop-color="#d3efe6"/><stop offset=".52" stop-color="#7fc6b8"/><stop offset="1" stop-color="#419987"/>
+    </linearGradient>
+    <linearGradient id="shoe" x2=".7" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#dcf5e9"/><stop offset=".51" stop-color="#92d4c6"/><stop offset="1" stop-color="#4caa9a"/>
+    </linearGradient>
+    <linearGradient id="shirt" x2="1" y2=".65" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f6e6c8"/><stop offset=".4" stop-color="#fff8e8"/><stop offset="1" stop-color="#d2bc98"/>
+    </linearGradient>
+    <linearGradient id="shorts" x2="1" y2=".35" gradientUnits="objectBoundingBox">
+      <stop stop-color="#88c6b7"/><stop offset=".43" stop-color="#65aa9b"/><stop offset="1" stop-color="#2a786e"/>
+    </linearGradient>
+    <linearGradient id="lace" x2=".71" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fff7e1"/><stop offset="1" stop-color="#ccae81"/>
+    </linearGradient>
+    <radialGradient id="blush">
+      <stop stop-color="#e7967e" stop-opacity=".55"/><stop offset="1" stop-color="#efad91" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#4f9f92" stop-opacity=".37"/><stop offset="1" stop-color="#4f9f92" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="shortsClip">
+      <path d="M152 569q93 22 195 0 40 50 45 154c3 23-34 47-85 45-39 1-53-19-57-60-5 40-16 59-61 60-48 1-87-13-85-35 3-65 16-121 48-164Z"/>
+    </clipPath>
+  </defs>
+  <ellipse cx="250" cy="1069" rx="215" ry="32" fill="url(#shadow)"/>
+  <ellipse cx="250" cy="1069" rx="205" ry="27" fill="none" stroke="#fffdf7" stroke-opacity=".68" stroke-width="2.6"/>
+  <ellipse cx="250" cy="1068" rx="179" ry="19" fill="none" stroke="#65ac9e" stroke-opacity=".36" stroke-width="2" stroke-dasharray="4 11"/>
+  <g stroke="#ebfbf2" stroke-width="2.6">
+    <path d="M162 713q15-7 71 8l-17 278q-27 19-71-5Z" fill="url(#limb)"/>
+    <path d="M268 724q26-17 70-7l18 280q-48 17-71 0Z" fill="url(#limb)"/>
+    <path d="M108 391q-26 32-44 79L17 598q5 26 41 33l49-123 38-92Z" fill="url(#limb)"/>
+    <path d="M392 391q26 32 44 79l47 128q-5 26-41 33l-49-123-38-92Z" fill="url(#limb)"/>
+    <path d="M35 587c20-2 32 15 32 33 0 22-12 38-29 38-17 0-29-15-28-31 0-20 12-36 25-40Z" fill="url(#shoe)"/>
+    <path d="M465 587c-20-2-32 15-32 33 0 22 12 38 29 38 17 0 29-15 28-31 0-20-12-36-25-40Z" fill="url(#shoe)"/>
+    <path d="M163 980c22-5 54 1 56 26 3 24-21 43-47 46-29 3-60-11-60-34 1-21 23-33 51-38Z" fill="url(#shoe)"/>
+    <path d="M337 980c-22-5-54 1-56 26-3 24 21 43 47 46 29 3 60-11 60-34-1-21-23-33-51-38Z" fill="url(#shoe)"/>
+    <path d="M221 321h58v31q-2 16-29 16t-29-16Z" fill="url(#limb)"/>
+  </g>
+  <path d="M105 423q-26 60-47 149m337-149q26 60 47 149M172 753l-12 224m168-224 14 224" fill="none" stroke="#dcf7ee" stroke-width="9" stroke-linecap="round" opacity=".53"/>
+  <path d="M197 345c-86 14-109 39-121 120-4 25 19 39 50 36l34-13-3 90q89 24 186 0l-3-90 34 13c36 2 44-11 40-35-16-84-38-107-111-121-9 19-28 24-52 24-24 0-42-7-54-24Z" fill="url(#shirt)" stroke="#fff8e5" stroke-width="3"/>
+  <path d="M197 350q16 22 53 23 34 1 54-24" fill="none" stroke="#b89c72" stroke-opacity=".45" stroke-linecap="round" stroke-width="12"/>
+  <path d="M198 349q18 20 52 21 35 0 53-21" fill="none" stroke="#fff4da" stroke-linecap="round" stroke-width="8"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M115 390q24 34-9 96m271-95q-1 48 27 92m-200-105q-9 74-1 137m81-133q17 62 1 135m-38-92q-12 90-8 133m-77-71q24 15 54 23m119-22q-30 16-47 20m51-16q-13 26-56 52m-119-45q26 26 62 45m-46 10q68 33 140-2m-145 10q75 32 149 1" stroke="#9d825f" stroke-width="4.4" opacity=".35"/>
+    <path d="M114 397q16 40-11 85m282-84q1 47 23 74m-213-32q-6 58-14 109m123-150q14 56 8 111m-3 28q-27 24-48 23m-82-10q22 12 48 13" stroke="#fffcf0" stroke-width="4.6" opacity=".45"/>
+  </g>
+  <path d="M307 462q3-18 11-29" fill="none" stroke="#378578" stroke-width="3" stroke-linecap="round"/>
+  <path d="M313 450q-21-13-13-21 9-7 15 13 6-18 24-14-3 15-24 19" fill="url(#leaf)" stroke="#40978a" stroke-width="1.4"/>
+  <path d="M152 569q93 22 195 0 40 50 45 154c3 23-34 47-85 45-39 1-53-19-57-60-5 40-16 59-61 60-48 1-87-13-85-35 3-65 16-121 48-164Z" fill="url(#shorts)" stroke="#d1ebe0" stroke-width="3"/>
+  <g clip-path="url(#shortsClip)" fill="none" stroke-linecap="round">
+    <path d="M140 581q104 27 217-2l13 36q-109 36-250-1Z" fill="#418b80" stroke="#225f56" stroke-width="3"/>
+    <path d="m157 578-9 35m19-33-9 36m19-35-6 36m17-34-6 36m15-33-4 35m14-33-4 34m15-33-3 34m13-33-2 34m14-34-1 35m15-35v35m14-36 1 35m12-35 3 34m10-36 4 35m8-36 5 35m6-36 6 34m5-37 8 36m5-39 8 35" stroke="#235d53" stroke-width="2.6" opacity=".5"/>
+    <path d="M176 637q-27 45-33 91m88-86q-50 61-54 99m97-102q27 39 32 102m-4-105q30 33 37 82m-213 20q40 26 106 10m42 0q61 15 103-16" stroke="#276b61" stroke-width="4.3" opacity=".55"/>
+    <path d="M178 637q-31 48-35 91m82-87q-17 19-22 77m-74 29q38 17 101 4m46 3q54 12 91-14" stroke="#ade0d1" stroke-width="4.3" opacity=".45"/>
+  </g>
+  <g fill="url(#lace)" stroke="#a18560" stroke-width="2" stroke-opacity=".55">
+    <path d="M248 615q-28-23-39-10-7 10 8 16 17 6 31-6Zm5 0q26-22 37-10 8 11-7 17-16 4-30-7Z"/>
+    <path d="M247 618q-10 12-27 46c-3 9 7 12 12 4l20-43 20 37c5 8 15 2 10-6l-25-39Z"/>
+    <circle cx="251" cy="615" r="10.5"/>
+  </g>
+  <g>
+    <ellipse cx="250" cy="203" rx="166" ry="141" fill="url(#face)" stroke="#fcfff7" stroke-width="4"/>
+    <path d="M99 244c30 49 80 75 151 76 77-1 124-28 152-77-19 60-77 100-152 101-73 0-132-39-151-100Z" fill="#23786e" opacity=".22"/>
+    <ellipse cx="161" cy="251" rx="35" ry="21" fill="url(#blush)"/>
+    <ellipse cx="335" cy="251" rx="35" ry="21" fill="url(#blush)"/>
+    <ellipse cx="171" cy="128" rx="23" ry="14" transform="rotate(-21 171 128)" fill="#fffdf3" opacity=".48"/>
+    <ellipse cx="198" cy="211" rx="14" ry="19" fill="#164c43"/>
+    <ellipse cx="300" cy="211" rx="14" ry="19" fill="#164c43"/>
+    <circle cx="203" cy="204" r="4.5" fill="#fffdf3"/>
+    <circle cx="305" cy="204" r="4.5" fill="#fffdf3"/>
+    <path d="M229 251q21 21 42 0" fill="none" stroke="#155045" stroke-width="8" stroke-linecap="round"/>
+    <path d="M250 76V26" fill="none" stroke="#2f8276" stroke-width="11" stroke-linecap="round"/>
+    <path d="M248 54C208-3 158 7 136 33c11 30 50 49 112 21Z" fill="url(#leaf)" stroke="#d8eee4" stroke-opacity=".67" stroke-width="2.4"/>
+    <path d="M252 54C281 7 341-11 374 28c-18 37-70 51-122 26Z" fill="url(#leaf)" stroke="#d8eee4" stroke-opacity=".67" stroke-width="2.4"/>
+    <path d="M151 32q39-4 97 22m4 0q59-29 107-30m-184-1q15 1 27 13m84-6q29-17 57-10" fill="none" stroke="#dcf4e9" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

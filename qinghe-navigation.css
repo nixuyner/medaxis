@@ -1,0 +1,65 @@
+:root {
+  --qinghe-nav-gutter: calc(82px + env(safe-area-inset-bottom, 0px));
+}
+
+.qinghe-panel {
+  top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.qinghe-has-nav .panel {
+  bottom: var(--qinghe-nav-gutter);
+}
+
+.qinghe-has-nav .qinghe-panel {
+  padding-bottom: 0;
+}
+
+.qinghe-mount {
+  min-height: 100%;
+}
+
+.qinghe-nav {
+  width: min(calc(100% - 24px), 560px);
+  margin-inline: auto;
+}
+
+.qinghe-nav .tab {
+  text-decoration: none;
+  touch-action: manipulation;
+}
+
+.qinghe-nav .tab span {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.qinghe-nav .tab:focus-visible {
+  outline: 2px solid var(--qh-pine);
+  outline-offset: -2px;
+}
+
+/* The navigation now has its own space below the scrollable panels. */
+.s2-grid,
+.s3-mini {
+  padding-bottom: 14px;
+}
+
+.p-signout {
+  margin-bottom: 14px;
+}
+
+.ma-detail .ma-body {
+  padding-bottom: 28px;
+}
+
+/* Let the conversation and device actions sit near the bottom when space allows. */
+.qinghe-has-nav .qh-cd-chat {
+  min-height: calc(100dvh - env(safe-area-inset-top, 0px) - var(--qinghe-nav-gutter));
+}
+
+.qinghe-panel .qh-cd-device {
+  min-height: calc(100dvh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+}
